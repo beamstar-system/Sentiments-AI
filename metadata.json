@@ -1,0 +1,5 @@
+{
+  "name": "Sentiments AI",
+  "description": "A comprehensive customer sentiment dashboard that analyzes raw text reviews to provide trend lines, word clouds, and actionable executive summaries using advanced AI reasoning.",
+  "requestFramePermissions": []
+}
